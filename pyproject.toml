@@ -1,0 +1,40 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "service-triage-agent"
+version = "0.1.0"
+description = "Triage cases, cite the policy, draft the reply, escalate what is risky"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+dependencies = ["pydantic>=2.6", "pyyaml>=6", "langchain-anthropic>=0.3"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "ruff>=0.5"]
+
+[project.scripts]
+service-triage-agent = "triage_agent.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+triage_agent = ["*.yaml", "*.json"]
+
+[tool.ruff]
+line-length = 130
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "S"]
+ignore = ["S101", "S608", "E501"]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/*" = ["E501", "S105", "S106", "S311"]
+"scripts/*" = ["S311", "E501"]
+"src/triage_agent/synth.py" = ["S311"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

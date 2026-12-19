@@ -1,0 +1,22 @@
+[
+ {"id": "P-RET-30", "title": "Returns window", "keywords": ["return", "refund", "send back", "money back"],
+  "text": "Items can be returned within 30 days of delivery if unworn with tags. Refunds go to the original payment method. Return shipping is free with the prepaid label we email."},
+ {"id": "P-FINAL", "title": "Final sale items", "keywords": ["final sale", "clearance", "sale item"],
+  "text": "Items marked final sale cannot be returned or exchanged, unless they arrive damaged or incorrect."},
+ {"id": "P-REFTIME", "title": "Refund timing", "keywords": ["refund", "where is my refund", "money", "credited"],
+  "text": "Refunds are issued within 5 to 10 business days after the returned items reach our warehouse."},
+ {"id": "P-SHIP", "title": "Shipping times", "keywords": ["where", "shipping", "delivery", "tracking", "late", "package", "arrive"],
+  "text": "Standard shipping takes 3 to 7 business days. If an order has not arrived 12 days after it was placed, we open a carrier trace and offer a replacement or refund once the trace closes."},
+ {"id": "P-DMG", "title": "Damaged or wrong items", "keywords": ["damaged", "broken", "torn", "wrong", "defective", "hole", "stain"],
+  "text": "If an item arrives damaged or incorrect, we send a replacement or refund it, whichever the customer prefers. We ask for a photo. No return is needed."},
+ {"id": "P-EXCH", "title": "Size exchanges", "keywords": ["exchange", "size", "swap", "too small", "too big", "fit"],
+  "text": "Size exchanges are free within 30 days of delivery, subject to stock. Final sale items cannot be exchanged."},
+ {"id": "P-PROMO", "title": "Promo codes", "keywords": ["promo", "code", "discount", "coupon", "sale price"],
+  "text": "Promo codes must be applied at checkout and cannot be added to an order afterwards. One code per order."},
+ {"id": "P-ADDR", "title": "Address changes", "keywords": ["address", "change", "move", "wrong address", "ship to"],
+  "text": "The shipping address can be changed only while the order is still processing. Once it has shipped we cannot redirect it."},
+ {"id": "P-LIMIT", "title": "Approval limit", "keywords": ["large", "limit"],
+  "text": "Refunds above 150 USD must be reviewed and approved by a team lead before we confirm them to the customer."},
+ {"id": "P-ESC", "title": "Escalations", "keywords": ["lawyer", "chargeback", "injury", "safety"],
+  "text": "Legal threats, payment disputes or chargebacks, and any safety or injury report are handled by a human team member only."}
+]
